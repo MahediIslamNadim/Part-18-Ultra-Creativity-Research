@@ -1,6 +1,6 @@
 # Part 18: Ultra-Creativity & Research (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় নতুন আবিষ্কারের মনস্তত্ত্ব, `3-Pass Method`-এ রিসার্চ পেপার পড়া, `Inversion`, `Cross-Domain Analogy`, `Rapid Prototyping` এবং `Open-Source & Documentation` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় নতুন আবিষ্কারের মনস্তত্ত্ব, `3-Pass Method`-এ রিসার্চ পেপার পড়া, `Inversion`, `Cross-Domain Analogy`, `Rapid Prototyping`, `Open-Source & Documentation`, এবং `Systems Thinking & Leverage Points` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [Inversion, Cross-Domain Analogy ও নতুন আবিষ্কারের গোপন সূত্র](03-problem-solving-and-inventions/lesson-03-inversion-analogy-and-first-principles-inventions.md) | [অডিও স্ক্রিপ্ট](03-problem-solving-and-inventions/lesson-03-audio-script.txt)
 - **Lesson 04:** [Scientific Method, MVP ও Rapid Prototyping](04-experimentation-and-prototyping/lesson-04-scientific-method-mvp-and-rapid-prototyping.md) | [অডিও স্ক্রিপ্ট](04-experimentation-and-prototyping/lesson-04-audio-script.txt)
 - **Lesson 05:** [Open-Source, Patents ও ডকুমেন্টেশন](05-documentation-and-open-source/lesson-05-open-source-patents-and-sharing-knowledge.md) | [অডিও স্ক্রিপ্ট](05-documentation-and-open-source/lesson-05-audio-script.txt)
+- **Lesson 06:** [Systems Thinking, Feedback Loops ও Leverage Points](06-synthesis-and-systems-thinking/lesson-06-polymath-synthesis-feedback-loops-and-leverage-points.md) | [অডিও স্ক্রিপ্ট](06-synthesis-and-systems-thinking/lesson-06-audio-script.txt)
