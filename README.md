@@ -1,6 +1,6 @@
 # Part 18: Ultra-Creativity & Research (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় নতুন আবিষ্কারের মনস্তত্ত্ব, `3-Pass Method`-এ রিসার্চ পেপার পড়া, `Inversion`, `Cross-Domain Analogy`, `Rapid Prototyping`, `Open-Source & Documentation`, `Systems Thinking & Leverage Points`, `Experiment Design, A/B Testing & Research Paper Writing`, এবং `Peer Review, Reproducibility, Research Ethics & Impact` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় নতুন আবিষ্কারের মনস্তত্ত্ব, `3-Pass Method`-এ রিসার্চ পেপার পড়া, `Inversion`, `Cross-Domain Analogy`, `Rapid Prototyping`, `Open-Source & Documentation`, `Systems Thinking & Leverage Points`, `Experiment Design, A/B Testing & Research Paper Writing`, `Peer Review, Reproducibility, Research Ethics & Impact`, এবং `TRIZ, Biomimicry, Grant Writing & Building a Home Research Lab` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -12,3 +12,4 @@
 - **Lesson 06:** [Systems Thinking, Feedback Loops ও Leverage Points](06-synthesis-and-systems-thinking/lesson-06-polymath-synthesis-feedback-loops-and-leverage-points.md) | [অডিও স্ক্রিপ্ট](06-synthesis-and-systems-thinking/lesson-06-audio-script.txt)
 - **Lesson 07:** [এক্সপেরিমেন্ট ডিজাইন, A/B Testing, Controls ও প্রথম Research Paper লেখা](07-research-design-and-writing/lesson-07-designing-experiments-ab-testing-and-writing-research-papers.md) | [অডিও স্ক্রিপ্ট](07-research-design-and-writing/lesson-07-audio-script.txt)
 - **Lesson 08:** [Peer Review, Reproducibility, Research Ethics ও আইডিয়া থেকে বাস্তব প্রভাব (Impact)](08-peer-review-ethics-and-impact/lesson-08-peer-review-reproducibility-research-ethics-and-turning-ideas-into-impact.md) | [অডিও স্ক্রিপ্ট](08-peer-review-ethics-and-impact/lesson-08-audio-script.txt)
+- **Lesson 09:** [TRIZ, Biomimicry, Grant Writing ও নিজস্ব Research Lab তৈরি](09-triz-biomimicry-and-funding-research/lesson-09-triz-biomimicry-grant-writing-and-building-a-research-lab.md) | [অডিও স্ক্রিপ্ট](09-triz-biomimicry-and-funding-research/lesson-09-audio-script.txt)
